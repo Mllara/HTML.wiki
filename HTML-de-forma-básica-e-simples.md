@@ -1,99 +1,136 @@
-HTML de forma básica e simples
-Introdução
-O HTML é a sigla em inglês para HyperText Markup Language, que, em português significa linguagem para marcação de hipertexto. Hipertexto é todo texto inserido em um documento para a web e tem como característica a possibilidade de se interligar a outros documentos da web com uso de links, incluindo imagnes, vídeos, gráficos, sons e conteúdos. Assim como o HTML, o CSS é fundamental para criação de uma página na web, e este está comprometido em dar vida nas páginas trazendo cores, estilos de fontes e formatando, transformando completamente uma página simples em uma página mais elaborada. CSS significa Cascading Style Sheets, ou seja, Folhas de Estilo em Cascatas.
+**Introdução**
 
-Como funciona HTML
+O HTML é a sigla em inglês para Hyper Text Markup Language, que, em português significa linguagem para marcação de hipertexto. 
+Hipertexto é todo texto inserido em um documento para a web e tem como característica a possibilidade de se interligar a outros documentos da web com uso de links, incluindo imagens, vídeos, gráficos, sons e conteúdos. 
+Assim como o HTML, o CSS é fundamental para criação de uma página na web, e este está comprometido em dar vida nas páginas trazendo cores, estilos de fontes e formatando, transformando completamente uma página simples em uma página mais elaborada. CSS significa Cascading Style Sheets, ou seja, Folhas de Estilo em Cascatas.
+
+**Como funciona HTML**
+
 Foi criada pelo britânico Tim Berners. Inicialmente os conteúdos eram essencialmente hipertextos, com a hipermídia, e hoje o HTML é uma linguagem para marcação de conteúdos web em geral, permitindo uma estruttura básica na web para os diversos conteúdos. Desde a invenção da web, em 1992, a HTML evoluiu por oito versões:
 
 HTML
+
 HTML +
+
 HTML 2.0
+
 HTML 3.0
+
 HTML 3.2
+
 HTML4.0
+
 HTML4.01
+
 HTML 5
+
 Através de um documento HTML (extensão.html) o navegador faz a leitura do arquivo e renderiza o seu conteúdo para que o usuário final possa visualizá-lo, e podem ser por qualquer navegador(como Chrome, Safari, Mozila Firefox, entre outros).
 Principais Tags da HTML
 Atualmente são mais de 140 tags, e algumas das mais utilizadas são:
 
-html
-html
+
+**html**
+
 Ele é o elemento raiz do documento que engloba as seções HEAD e BODY.
 
-head
+**head**
+
 Declara informações como título e metadados da página
 
-title
+**title**
+
 Define o título do documento.
 
-meta
+**meta**
+
 Ele se destina a fornecer informações adicionais sobre o documento, tais como a codificação de caracteres, o nome do autor do documento, entre outros. Os metadados são usados pelos navegadores (como exibir conteúdo), pelos mecanismos de pesquisa (palavras-chave) e por outros serviços da web
 
-body
+**body**
+
 Local para declarar todos os elementos que irão compor o corpo da página.
 
-h1-h6
+**h1-h6**
+
 Tags para definir um título e subtítulos, variando de 1 a 6, sendo h1 o título mais importante e o h6 de menor importância.
 
-p
+**p**
+
 Tag para definir um parágrafo
 
-a
+**a**
+
 Tag de link, junto com o href="" é responsável por criar um link dentro da página.
 
-ol
+**ol**
+
 Define uma lista ordenada.
 
-ul
+**ul**
+
 Define uma lista não ordenada.
 
-li
+**li**
+
 Define um item de uma lista.
 
-div
+**div**
+
 Define uma divisão. É um elemento do tipo nível de bloco e se destina a criar um container geral para outros elementos. Não possui valor semântico, sem alterar a renderização.
 
-nav
+**nav**
+
 Define uma navegação.
 
-span
+**span**
+
 É um elemento do tipo inline e destina a criar um container geral para outros elementos inline. Assim como o elemento div não possui valor semântico. A diferença entre o span e a div se dá pelo primeiro ser elemento inline e o segundo em bloco. O span servirá como uma espécie de caixa para que seu conteúdo seja renderizado em uma cor diferente, ou com tamanho de letra diferente, utilizando o CSS.
 
-form
+**form**
+
 Define um formulário
 
-input
+**input**
+
 Define os campos do formulário.
 
-buttom
+**buttom**
+
 Define um botão.
 
-img
+**img**
+
 Permite inserir uma imagem no seu documento
 
-strong
+**strong**
+
 Elemento inline, causa efeito de renderização e possui valor semântico. O elemento strong da ênfase em nefrito. Esse efeito para um internauta sem visão terá voz forte em ênfase, e assim saberá que aquele trecho foi destacado.
 
-b
+**b**
+
 Elemento inline, causa efeito de renderização e possui valor semântico. Tem efeito negrito, sem forte ênfase como strong.
 
-i
+**i**
+
 É do tipo inline e causam enfeito de renderização. Dá aspecto visual em itálico às letras.
 
-em
+**em**
+
 É do tipo inline e causam enfeito de renderização. Dá aspecto visual em itálico às letras, porém com ênfase.
 
-small
+**small**
+
 É do tipo inline e se destina a marcar pequenos trechos de texto relacionados com conteúdo do texto no qual foram marcados. Notas sobre direitos autorais no rdapé do site e pequenas notas de advertência. A renderização de textos marcados com esse elemento é feita com tamanho de fonte menor do que o do texto no qual foram marcados.
 
-hr
+**hr**
+
 Destina-se a criar uma linha reta horizontal de 1px. É um elemento vazio, ou seja, existe apenas uma tag de abertura.
 
-br
+**br**
+
 É um elemento vazio, isto é, existe apenas sua tag de abertura, e destina-se a criar uma quebra de linha.
 
-article
+**article**
+
 É um elemento do tipo bloco e destina-se a marcar conteúdos que possam ser distribuídos, reutilizados e entendidos isoladamente, como um post de um fórum, comentário de um blog, um widget interativo, por exemplo.
 
 OBS*o W3C considera oficialmente somente as versões HTML 2.0, HTML 3.2, HTML 4.0, HTML 4.01 e HTML 5.
